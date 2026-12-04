@@ -1,0 +1,123 @@
+{
+  "n_rows": 303,
+  "pct_disease": 45.9,
+  "n_train": 242,
+  "n_test": 61,
+  "best_model": "Logistic Regression",
+  "cv_roc_auc": 0.904,
+  "test_accuracy": 0.885,
+  "test_recall": 0.929,
+  "test_precision": 0.839,
+  "test_f1": 0.881,
+  "test_roc_auc": 0.968,
+  "boot_lo": 0.803,
+  "boot_hi": 0.967,
+  "cv_table": [
+    {
+      "Model": "Logistic Regression",
+      "CV accuracy": 0.847,
+      "CV recall": 0.783,
+      "CV ROC-AUC": 0.904,
+      "AUC std": 0.014
+    },
+    {
+      "Model": "Decision Tree",
+      "CV accuracy": 0.773,
+      "CV recall": 0.729,
+      "CV ROC-AUC": 0.832,
+      "AUC std": 0.03
+    },
+    {
+      "Model": "Random Forest",
+      "CV accuracy": 0.826,
+      "CV recall": 0.792,
+      "CV ROC-AUC": 0.897,
+      "AUC std": 0.026
+    },
+    {
+      "Model": "Naive Bayes",
+      "CV accuracy": 0.719,
+      "CV recall": 0.846,
+      "CV ROC-AUC": 0.877,
+      "AUC std": 0.024
+    },
+    {
+      "Model": "SVM (RBF)",
+      "CV accuracy": 0.826,
+      "CV recall": 0.783,
+      "CV ROC-AUC": 0.884,
+      "AUC std": 0.023
+    }
+  ],
+  "test_table": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.885,
+      "Precision": 0.839,
+      "Recall": 0.929,
+      "F1": 0.881,
+      "ROC-AUC": 0.968
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.869,
+      "Precision": 0.857,
+      "Recall": 0.857,
+      "F1": 0.857,
+      "ROC-AUC": 0.871
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.869,
+      "Precision": 0.833,
+      "Recall": 0.893,
+      "F1": 0.862,
+      "ROC-AUC": 0.952
+    },
+    {
+      "Model": "Naive Bayes",
+      "Accuracy": 0.885,
+      "Precision": 0.839,
+      "Recall": 0.929,
+      "F1": 0.881,
+      "ROC-AUC": 0.976
+    },
+    {
+      "Model": "SVM (RBF)",
+      "Accuracy": 0.869,
+      "Precision": 0.812,
+      "Recall": 0.929,
+      "F1": 0.867,
+      "ROC-AUC": 0.953
+    }
+  ],
+  "confusion": {
+    "tn": 28,
+    "fp": 5,
+    "fn": 2,
+    "tp": 26
+  },
+  "test_precision_check": 0.839,
+  "top_positive": [
+    "sex",
+    "cp_4.0",
+    "thal_7.0",
+    "ca_2.0",
+    "slope_2.0"
+  ],
+  "top_negative": [
+    "ca_0.0",
+    "cp_1.0",
+    "cp_3.0",
+    "thal_3.0",
+    "slope_1.0"
+  ],
+  "clustering": {
+    "best_k": 2,
+    "silhouette_kmeans": 0.169,
+    "silhouette_hier": 0.159,
+    "ari_kmeans_vs_disease": 0.253,
+    "ari_hier_vs_disease": 0.232,
+    "ari_between_methods": 0.308
+  }
+}
